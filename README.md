@@ -15,3 +15,7 @@ CEO Workbench combines a web workspace for tasks, finance, and documents with a 
 ## Development
 
 Install the Node.js dependencies, then use the scripts in `package.json` to start the site or run the workflow tools. Configure local credentials outside version control.
+
+## 工程方法
+
+我做复杂系统坚持架构先行：先定边界与契约，再用类型检查、单元测试和 CI 持续验证规则；每一步都可检查，最后由人审阅实际结果。
